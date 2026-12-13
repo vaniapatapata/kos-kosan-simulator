@@ -1,5 +1,5 @@
 const Game = {
-  money: 5000000,
+  money: 1000000000,
   day: 1,
   month: 1,
   reputation: 50,
